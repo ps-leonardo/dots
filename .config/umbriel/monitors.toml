@@ -21,42 +21,42 @@ name = "music"
 
 [[workspace]]
 name = "1"
-output = "DP-1"
+home_output = "DP-1"
 
 [[workspace]]
 name = "2"
-output = "DP-2"
+home_output = "DP-2"
 layout.mode = "scrolling"
 
 [[workspace]]
 name = "3"
-output = "DP-1"
+home_output = "DP-1"
 layout.mode = "master"
 
 [[workspace]]
 name = "4"
-output = "DP-2"
+home_output = "DP-2"
 
 [[workspace]]
 name = "5"
-output = "DP-1"
+home_output = "DP-1"
 
 [[workspace]]
 name = "6"
-output = "DP-2"
+home_output = "DP-2"
 
 [[workspace]]
 name = "7"
-output = "DP-1"
+home_output = "DP-1"
 
 [[workspace]]
 name = "8"
-output = "DP-2"
+home_output = "DP-2"
 
 [[workspace]]
 name = "9"
-output = "DP-1"
+home_output = "DP-1"
 
 [[workspace]]
 name = "10"
-output = "DP-2"
+home_output = "DP-2"

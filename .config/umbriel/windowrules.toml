@@ -28,12 +28,16 @@ default_scratchpad = "music"
 [[window_rule]]
 match.app_id = "^(mpv)$"
 default_floating = true
-default_workspace = "2"
+default_workspace = "5"
 
 [[window_rule]]
 match.app_id = "^(steam)$"
-default_floating = false
+default_floating = true
 default_workspace = "3"
+
+[[window_rule]]
+match.title = "Steam"
+default_floating = false
 
 [[window_rule]]
 match.app_id = "^(equibop)$"

@@ -20,6 +20,7 @@ files = ["noctalia.toml"]
 
 [general]
 autostart = ["noctalia", "dbus-update-activation-environment", "equibop", "steam", "ghostty --gtk-single-instance=true --quit-after-last-window-closed=false --initial-window=false"]
+attach_modal_dialogs = false
 
 [input.keyboard]
 layout = "br,us"
@@ -30,7 +31,7 @@ size = 24
 follows_focus = true
 
 [input.focus]
-follows_mouse = true
+follows_mouse = "always"
 
 [layout]
 mode = "dwindle"
