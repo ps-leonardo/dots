@@ -1,6 +1,12 @@
-[bar.default]
+[bar]
+order = ["Bares"]
+
+[bar.Bares]
+background_opacity = 0.7499999832361937
+capsule_thickness = 0.749999986961484
 center = ["workspaces"]
 end = ["cpu", "ram", "temp", "spacer_3", "tray", "notifications", "spacer_3", "volume", "date", "clock"]
+font_family = "Noto Sans"
 margin_ends = 0
 position = "bottom"
 radius_bottom_left = 0
@@ -10,30 +16,29 @@ thickness = 28
 
 [desktop_widgets]
 enabled = false
+schema_version = 2
+widget_order = []
 
-[idle]
-behavior_order = ["lock", "screen-off", "lock-and-suspend"]
-pre_action_fade_seconds = 5
+[desktop_widgets.grid]
+cell_size = 16
+major_interval = 4
+visible = true
 
-[idle.behavior.lock]
-action = "lock"
-enabled = true
-timeout = 600.0
+[desktop_widgets.widget]
 
-[idle.behavior.lock-and-suspend]
-action = "lock_and_suspend"
-enabled = false
-timeout = 900.0
+[dock]
+background_opacity = 0.8899999801069498
 
-[idle.behavior.screen-off]
-action = "screen_off"
-enabled = true
-timeout = 660.0
+[location]
+auto_locate = true
+
+[lockscreen]
+tint_intensity = 0.0
 
 [lockscreen_widgets]
-enabled = false
+enabled = true
 schema_version = 2
-widget_order = ["lockscreen-login-box@DP-2", "lockscreen-login-box@DP-1"]
+widget_order = ["lockscreen-login-box@DP-1", "lockscreen-login-box@DP-2", "lockscreen-widget-0000000000000001", "lockscreen-widget-0000000000000002"]
 
 [lockscreen_widgets.grid]
 cell_size = 16
@@ -52,7 +57,7 @@ rotation = 0.0
 type = "login_box"
 
 [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
-background_color = "surface_variant"
+background_color = "surface_container"
 background_opacity = 0.88
 background_radius = 12.0
 center_password_text = false
@@ -63,6 +68,8 @@ show_caps_lock = true
 show_keyboard_layout = true
 show_login_button = true
 show_media = true
+show_media_controls = true
+show_password_reveal = true
 show_session_buttons = true
 show_unlock_hint = true
 show_weather = true
@@ -79,7 +86,7 @@ rotation = 0.0
 type = "login_box"
 
 [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
-background_color = "surface_variant"
+background_color = "surface_container"
 background_opacity = 0.88
 background_radius = 12.0
 center_password_text = false
@@ -90,24 +97,81 @@ show_caps_lock = true
 show_keyboard_layout = true
 show_login_button = true
 show_media = true
+show_media_controls = true
+show_password_reveal = true
 show_session_buttons = true
 show_unlock_hint = true
 show_weather = true
 
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+box_height = 176.0
+box_width = 288.0
+cx = 1280.0
+cy = 244.0
+output = "DP-1"
+placement_height = 1080.0
+placement_width = 2560.0
+rotation = -0.0
+type = "clock"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+background = false
+background_color = "surface"
+background_opacity = 0.13
+background_padding = 0
+background_radius = 32
+center_text = true
+circle = true
+clock_style = "digital"
+color = "on_surface"
+font_family = ""
+format = "{:%H:%M}"
+shadow = true
+show_seconds = true
+timezone = ""
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+box_height = 144.0
+box_width = 240.0
+cx = 699.0
+cy = 216.0
+output = "DP-2"
+placement_height = 768.0
+placement_width = 1366.0
+rotation = -0.0
+type = "clock"
+
+[lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+background = true
+background_color = "surface"
+background_opacity = 0.0
+background_padding = 10
+background_radius = 12
+center_text = true
+circle = true
+clock_style = "digital"
+color = "primary"
+font_family = ""
+format = "{:%H:%M}"
+shadow = true
+show_seconds = true
+timezone = ""
+
+[notification]
+background_opacity = 0.7499999832361937
+
 [osd]
-position = "top_right"
-position_vertical = "top_right"
+background_opacity = 0.7399999834597111
 
 [plugin_settings."noctalia/screen_recorder"]
-audio_bitrate = 128
 color_range = "full"
 video_codec = "av1"
-video_qp = 20
+video_source = "region"
 
 [plugin_settings."noctalia/wallhaven"]
+api_key = ""
 browser_placement = "floating"
 browser_position = "center"
-download_dir = "/home/leonardo/Pictures/Wallpapers"
 
 [plugins]
 enabled = ["noctalia/screen_recorder", "noctalia/wallhaven"]
@@ -123,70 +187,72 @@ settings_window_translucent = true
 auto_sync = true
 
 [shell.launcher]
-categories = false
+auto_paste = "off"
+category_icons_only = true
+show_app_origin_indicator = false
+show_navigation_labels = false
 show_session_button = false
 show_settings_button = false
 
 [shell.mpris]
-blacklist = ["librewolf", "chrome", "chromium", "firefox"]
+blacklist = ["firefox", "chromium", "chrome", "librewolf"]
 
 [shell.panel]
 control_center_placement = "floating"
 open_near_click_control_center = true
-open_near_click_session = true
-session_placement = "floating"
 transparency_mode = "glass"
+wallpaper_placement = "floating"
 
 [shell.screenshot]
 directory = "/home/leonardo/Pictures/Screenshots"
 
-[storage]
-key_file = "/home/leonardo/.config/noctalia/noctalia-storage-key"
-key_source = "file"
-
 [theme]
-builtin = "Catppuccin"
+builtin = "Rosé Pine"
+community_palette = "Oxocarbon"
+custom_palette = "wallhaven-6lygkx-mc"
 mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
 [theme.templates]
-builtin_ids = ["btop", "gtk3", "gtk4", "ghostty", "kcolorscheme", "qt", "starship", "umbriel"]
-community_ids = ["pywalfox", "discord", "bat", "lazygit", "yazi"]
+builtin_ids = ["btop", "gtk3", "gtk4", "ghostty", "kcolorscheme", "luciole", "qt", "umbriel"]
+community_ids = ["spicetify", "pywalfox", "cressida", "discord", "lazyvim", "steam", "fastfetch", "bat", "fzf", "lazygit", "starship", "yazi"]
+
+[theme.templates.user.spicetify]
+input_path = "spicetify_colorful.ini"
+output_path = "$XDG_CONFIG_HOME/spicetify/Themes/Colorful/color.ini"
+post_hook = "spicetify apply -q --no-restart"
 
 [wallpaper]
 directory = "/home/leonardo/Pictures/Wallpapers"
 
 [wallpaper.default]
-path = "/home/leonardo/Pictures/Wallpapers/wallhaven-yq9zo7.jpg"
+path = "/home/leonardo/Pictures/Wallpapers/wallhaven-d6zm1o.jpg"
 
 [wallpaper.last]
-path = "/home/leonardo/Pictures/Wallpapers/wallhaven-yq9zo7.jpg"
+path = "/home/leonardo/Pictures/Wallpapers/wallhaven-d6zm1o.jpg"
 
 [wallpaper.monitors.DP-1]
-path = "/home/leonardo/Pictures/Wallpapers/wallhaven-yq9zo7.jpg"
+path = "/home/leonardo/Pictures/Wallpapers/wallhaven-d6zm1o.jpg"
 
 [wallpaper.monitors.DP-2]
-path = "/home/leonardo/Pictures/Wallpapers/wallhaven-yq9zo7.jpg"
+path = "/home/leonardo/Pictures/Wallpapers/wallhaven-d6zm1o.jpg"
 
-[widget.clock]
-format = "{:%-I:%M %p}"
-
-[widget.date]
-format = "{:%d %b}"
+[widget.active_window]
+max_length = 355
 
 [widget.media]
 hide_when_no_media = true
 max_length = 255
 show_progress = true
+title_scroll = "on_hover"
 
 [widget.spacer_2]
-length = 15
 type = "spacer"
 
 [widget.spacer_3]
-length = 12
+length = 8
 type = "spacer"
 
 [widget.workspaces]
-active_pill_size = 1.3500000000000001
+active_pill_size = 1.3
