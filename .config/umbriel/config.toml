@@ -13,13 +13,27 @@
 # Optional split configuration
 # https://docs.noctalia.dev/umbriel/configuration/#include
 [include]
-files = ["keybinds.toml", "monitors.toml", "windowrules.toml", "appearance.toml", "env.toml", "/usr/share/umbriel/effects/border/pulse/effect.toml", "/usr/share/umbriel/effects/animation/reveal/effect.toml"]
+files = [
+  "keybinds.toml",
+  "monitors.toml",
+  "windowrules.toml",
+  "appearance.toml",
+  "animations.toml",
+  "env.toml",
+  "/usr/share/umbriel/effects/border/pulse/effect.toml",
+]
 
 [include.optional]
 files = ["noctalia.toml"]
 
 [general]
-autostart = ["noctalia", "dbus-update-activation-environment", "equibop", "steam", "ghostty --gtk-single-instance=true --quit-after-last-window-closed=false --initial-window=false"]
+autostart = [
+  "noctalia",
+  "dbus-update-activation-environment",
+  "discord",
+  "steam",
+  "ghostty --gtk-single-instance=true --quit-after-last-window-closed=false --initial-window=false",
+]
 attach_modal_dialogs = false
 
 [input.keyboard]

@@ -1,3 +1,12 @@
+# Fade unfocused windows
+[[window_rule]]
+match.is_focused = false
+opacity = 0.85
+
+[[window_rule]]
+match.is_focused = true
+opacity = 1.0
+
 # Float windows
 [[window_rule]]
 match.app_id = "^qt5ct$"
@@ -34,6 +43,7 @@ default_workspace = "5"
 match.app_id = "^(steam)$"
 default_floating = true
 default_workspace = "3"
+default_focused = false
 
 [[window_rule]]
 match.title = "Steam"
@@ -43,6 +53,13 @@ default_floating = false
 match.app_id = "^(equibop)$"
 default_floating = false
 default_workspace = "4"
+default_focused = false
+
+[[window_rule]]
+match.app_id = "^(discord)$"
+default_floating = false
+default_workspace = "4"
+default_focused = false
 
 # Blur all windows
 [[window_rule]]
