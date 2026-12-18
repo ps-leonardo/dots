@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+
+GREEN='\033[0;32m'
+RED='\033[0;31m'
+YELLOW='\033[1;33m'
+NC='\033[0m'
+
+printf "${YELLOW}flushing...${NC}\n"
+sync
+printf "${GREEN}done${NC}\n"
+
+printf "${YELLOW}ejecting $1${NC}\n"
+if output=$(sudo eject $1 2>&1); then
+  printf "${GREEN}ejected!${NC}\n"
+else
+  printf "${RED}Failed: $output${NC}\n"
+fi

@@ -1,5 +1,0 @@
-#!/bin/sh
-# Xsetup - run as root before the login dialog appears
-
-xrandr --output DisplayPort-0 --mode 2560x1080 --pos 0x0 --rotate normal
-xrandr --output DisplayPort-1 --off
